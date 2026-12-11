@@ -1,4 +1,4 @@
-ARG OPENPROJECT_VERSION=17.9.8
+ARG OPENPROJECT_VERSION=18.0.2
 FROM openproject/openproject:${OPENPROJECT_VERSION}
 
 LABEL org.opencontainers.image.title="openproject" \

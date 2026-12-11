@@ -172,19 +172,19 @@ class EnterpriseToken < ApplicationRecord
       end
 
       def mail
-        "admin@example.com"
+        "devops@bluecube.it"
       end
 
       def subscriber
-        "markasoftware-free-enterprise-mode"
+        "bluecube-enterprise"
       end
 
       def company
-        "markasoftware"
+        "Bluecube"
       end
 
       def domain
-        "markasoftware.com"
+        "bluecube.it"
       end
 
       def issued_at
@@ -216,7 +216,7 @@ class EnterpriseToken < ApplicationRecord
       end
 
       def plan
-        "markasoftware_free_enterprise_mode"
+        "bluecube_enterprise_mode"
       end
 
       def features
@@ -258,15 +258,15 @@ class EnterpriseToken < ApplicationRecord
   end
 
   def subscriber
-    "markasoftware-free-enterprise-mode"
+    "bluecube-enterprise"
   end
 
   def company
-    "markasoftware"
+    "Bluecube"
   end
 
   def domain
-    "markasoftware.com"
+    "bluecube.it"
   end
 
   def issued_at
@@ -298,7 +298,7 @@ class EnterpriseToken < ApplicationRecord
   end
 
   def plan
-    "markasoftware_free_enterprise_mode"
+    "bluecube_enterprise_mode"
   end
 
   def features
